@@ -1,0 +1,93 @@
+/* .info {
+    width: 480px;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: space-between;
+    color:darkturquoise;
+    font-size: 20px;
+}
+
+.range-slider {
+    width: 480px;
+    margin: 24px auto 0;
+}
+
+.single-thumb .range-slider__thumb[data-lower] {
+    width: 0;
+}
+
+.single-thumb .range-slider__range {
+    border-radius: 6px;
+}
+*/
+
+/* General reset */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Info row */
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+}
+
+/* Slider spacing */
+.single-thumb {
+  margin: 10px 0 5px 0;
+}
+
+/* Chart size control */
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Center text */
+.text-center {
+  text-align: center;
+}
+
+/* ========================= */
+/* 📱 Mobile Responsive CSS */
+/* ========================= */
+@media (max-width: 768px) {
+
+  /* Stack columns vertically */
+  .col-md-6,
+  .col-md-4,
+  .col-md-8 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  /* Fix Bootstrap col-6 issue */
+  .col-6 {
+    width: 100%;
+  }
+
+  /* Reduce heading size */
+  h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  /* Info value box full width */
+  .info div:last-child {
+    width: auto !important;
+    min-width: 100px;
+    text-align: right;
+  }
+
+  /* ✅ SAFE PIE CHART CENTERING (NO FLEX ON COLUMN) */
+  svg {
+    display: block;
+    margin: 0 auto;
+    width: 220px;
+    height: 220px;
+  }
+}
